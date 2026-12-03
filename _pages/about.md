@@ -69,7 +69,7 @@ I am open to collaboration and welcome inquiries from anyone interested in my re
 3. **Laibin Chang**, Yunke Wang, Bo Du, and Chang Xu. Color Correction Meets Cross-Spectral Refinement: A Distribution-Aware Diffusion for Underwater Image Restoration. IEEE Transactions on Multimedia **(TMM)**, 2025. **<font color="#888888">(CCF A, Core A*, IF=9.9)</font>**
 <!--[[Paper]](https://ieeexplore.ieee.org/abstract/document/11353942) [[Code]](https://github.com/LaibinChang/DiffColor.git)-->
 
-4. **Laibin Chang**, Yunke Wang, Longxiang Deng, Bo Du, and Chang Xu. WaterDiffusion: Learning a Prior-involved Unrolling Diffusion for Joint Underwater Saliency Detection and Visual Restoration. AAAI Conference on Artificial Intelligence **(AAAI)**, 2025. **<font color="#888888">(CCF A*)</font>**
+4. **Laibin Chang**, Yunke Wang, Longxiang Deng, Bo Du, and Chang Xu. WaterDiffusion: Learning a Prior-involved Unrolling Diffusion for Joint Underwater Saliency Detection and Visual Restoration. AAAI Conference on Artificial Intelligence **(AAAI)**, 2025. **<font color="#888888">(CCF A)</font>**
 <!--[[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/32196) [[Code]](https://github.com/LaibinChang/WaterDiffusion.git)-->
 
 5. **Laibin Chang**, Yunke Wang, Bo Du, and Chang Xu. Rectangling and enhancing underwater stitched image via content-aware warping and perception balancing. Neural Networks **(NN)** 2024. **<font color="#888888">(CCF B, Core A*, IF=7.2)</font>**
@@ -87,13 +87,13 @@ I am open to collaboration and welcome inquiries from anyone interested in my re
 9. Yufan Wang#, **Laibin Chang**#, and Bo Du. Alignment Beyond Language: Risk-Aware Satellite Video Tracking With a Prompt-Conditioned Foundation Model. IEEE Transactions on Dependable and Secure Computing **(TDSC)**, 2026. **<font color="#888888">(CCF A, Core A*, IF=6.8)</font>**
 <!--[[Paper]]( ) [[Code]]( )-->
 
-10. Yan Luo, **Laibin Chang**, Zefan Feng, Yi'ang Chen, Kui Jiang, and Zhengguo Li. State-Isolated Vision Mamba via Update-Tendency Routing for Underwater Image Enhancement. AAAI Conference on Artificial Intelligence **(AAAI)**, 2027. **<font color="#888888">(CCF A*)</font>**
+10. Yan Luo, **Laibin Chang**, Zefan Feng, Yi'ang Chen, Kui Jiang, and Zhengguo Li. State-Isolated Vision Mamba via Update-Tendency Routing for Underwater Image Enhancement. AAAI Conference on Artificial Intelligence **(AAAI)**, 2027. **<font color="#888888">(CCF A)</font>**
 <!--[[Paper]]( ) [[Code]]( )-->
 
-11. Xu Zhang, Xuhui Cao, Kangzhe Yuan, **Laibin Chang**, Yichu Xu, Shi Chen, Huan Zhang, and Yong Chen. Degradation-Guided Underwater Image Restoration with Task-Oriented Latent Control. AAAI Conference on Artificial Intelligence **(AAAI)**, 2027. **<font color="#888888">(CCF A*)</font>**
+11. Xu Zhang, Xuhui Cao, Kangzhe Yuan, **Laibin Chang**, Yichu Xu, Shi Chen, Huan Zhang, and Yong Chen. Degradation-Guided Underwater Image Restoration with Task-Oriented Latent Control. AAAI Conference on Artificial Intelligence **(AAAI)**, 2027. **<font color="#888888">(CCF A)</font>**
 <!--[[Paper]]( ) [[Code]]( )-->
 
-12. Hao Wang, Dexuan Zhao, Yi Xiao, Tingting Zheng, **Laibin Chang**, and Kui Jiang. CFI-MEF: Causal Factor Intervention for Multi-Exposure Image Fusion. AAAI Conference on Artificial Intelligence **(AAAI)**, 2027. **<font color="#888888">(CCF A*)</font>**
+12. Hao Wang, Dexuan Zhao, Yi Xiao, Tingting Zheng, **Laibin Chang**, and Kui Jiang. CFI-MEF: Causal Factor Intervention for Multi-Exposure Image Fusion. AAAI Conference on Artificial Intelligence **(AAAI)**, 2027. **<font color="#888888">(CCF A)</font>**
 <!--[[Paper]]( ) [[Code]]( )-->
 
 13. Yi'ang Chen, Han Li, **Laibin Chang**, Hui Liu, Kui Jiang, and Junjun Jiang. Selective Generative Restoration for Video Deraining via Uncertainty-Aware Diffusion. IEEE Transactions on Multimedia **(TMM)**, 2026. **<font color="#888888">(CCF A, Core A*, IF=9.9)</font>**
